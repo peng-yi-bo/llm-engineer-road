@@ -1,0 +1,42 @@
+# Python 基础忽略
+__pycache__/
+*.py[cod]
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 虚拟环境
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# LLM 项目专属：模型、数据集、日志、缓存
+*.bin
+*.safetensors
+*.pt
+*.pth
+data/
+dataset/
+models/
+checkpoints/
+logs/
+*.log
+.cache/
+huggingface/
